@@ -1,0 +1,32 @@
+body{
+    font-family: Arial;
+    text-align: left;
+    background-color: hsl(0, 0%, 100%);
+}
+
+h1{
+    color: hsl(202, 43%, 51%);
+}
+
+h2{
+    color: rgb(99, 143, 180);
+ }
+
+img{
+    width: 300px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+img:hover{
+    transform: scale(1.05);
+}
+
+p{
+    font-size: 17px;
+}
+
+ol{ 
+   font-size: 18px;   
+}
